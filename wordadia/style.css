@@ -1,0 +1,17 @@
+@font-face{font-family:Fredoka;src:url(/wordadia/fredoka.ttf);font-weight:600;font-display:swap}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#1a4896;color:#fff;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3,nav,footer,.soon{font-family:Fredoka,"Trebuchet MS",sans-serif;font-weight:600;line-height:1.12}
+a{color:inherit}a:focus-visible{outline:3px solid #ffc64a;outline-offset:3px}img{max-width:100%;height:auto;display:block}
+.in{max-width:1120px;margin:auto;padding-inline:max(5vw,16px)}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;padding-block:10px}nav a{padding:10px 0;text-decoration:none}nav [aria-current]{color:#ffd566}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center;padding-block:16px 56px}
+.top .logo{width:min(320px,70%)}.top h1{font-size:clamp(30px,4vw,44px);margin:24px 0 12px}.top p{margin:0 0 22px;max-width:34em}
+.top .hero{border-radius:22px;width:100%}.soon{display:inline-block;background:#ffc64a;color:#4a2500;border-radius:14px;padding:12px 20px}
+.pics{background:#0f2f6d;padding-block:44px}.pics h2{margin:0 0 20px;font-size:28px}.pics ul{list-style:none;margin:0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(6,minmax(0,1fr))}.pics img{border-radius:16px}
+footer{display:flex;flex-wrap:wrap;gap:4px 24px;padding-block:22px}footer a{padding:10px 0}
+.paper{background:#fff8ea;color:#23304f}.paper .in{max-width:760px;padding-block:36px 48px}.paper a{color:#1a4fa8}.paper h1{font-size:clamp(28px,5vw,38px);margin:0 0 6px}.paper h3{font-size:21px;margin:28px 0 6px}.paper p{margin:0 0 12px}.sum{background:#ffe7a8;border-radius:14px;padding:16px 18px;margin-top:16px!important}.paper section+section{border-top:3px solid #f0dcb4;margin-top:48px;padding-top:40px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px}.bar img{width:120px;margin-block:12px}
+@media(max-width:900px){.pics ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr);gap:20px;padding-bottom:36px}.top .hero{order:-1}.pics ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
